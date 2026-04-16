@@ -1,0 +1,4 @@
+The NewAppScreen components aren't in your project files because they're imported from the React Native package itself! This is why you can't find them in your template
+
+
+npx react-native run-android --verbose
