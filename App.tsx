@@ -11,7 +11,8 @@ import {
   SafeAreaProvider,
   
 } from 'react-native-safe-area-context';
-import Day1 from './components/day1';
+//import Day1 from './components/day1';
+import AppPro from './components/Stylesheet';
 //import { NewAppScreen } from '@react-native/new-app-screen';
 
 
@@ -23,7 +24,9 @@ function App() {
       <StatusBar barStyle={isDarkMode ? 'light-content' : 'dark-content'} />
       {/* <AppContent /> */}
 
-      <Day1/>
+      {/* <Day1/> */}
+
+      <AppPro/>
     </SafeAreaProvider>
   );
 }
